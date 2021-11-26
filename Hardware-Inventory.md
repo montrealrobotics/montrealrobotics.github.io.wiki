@@ -6,11 +6,15 @@ The idea is to keep an active list of the hardware/robots in the lab. It could a
 
 We should create a wiki page for each robot to provide details of how to use them.
 
-| Type  | Count  | Link | Status  | Name |
+| Type  | Count  | Link | Status  | Details |
 |---|---|---|---|---|
-| TR3  |   |   |   |   |
-| Locobot  |   |   |   |   |
-| UR5  |   |   |   |   |
-| Husky  |   |   |   |   |
+| TR3  |   |   |   | with lidar and   |
+| Locobot  |   |   |   |  with lidar and RGB-D and ViperX250 arm|
+| UR5  |   |   |   | with Parallel gripper (mounted on the desk, but we should be able to switch it to the Husky if desired) |
+| Husky  |   |   |   | with HDL 32 LiDAR, Sick LMS lidar, pint grey, Garmen GPS (Jetxon TX-2?)  |
 | Sword fighting robot  |   |   |   |   |
-| PiRobot |   |   |   |   |
+| PiRobot |   |   |   | with RGB-D sensor  |
+| Jackel |   |   |   | with VLP-16 LiDAR, hokuyu lidar, point grey camera, Garmin GPS (Jetson TX-2?) |
+| Stanford Pupper |   |   |   | with RGB-D camera and soon with ErgoJr-based gripper |
+| Duckietown |   |   |   | RBD?  |
+
