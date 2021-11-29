@@ -18,7 +18,7 @@ Members:
 ### PR:
 Help promote the great work the lab is doing via, twitter, blog posts, encourage workshops, etc.
 
-Members: 
+Members: Dishank
 
 ### Social:
 Plan events for the group. The idea is to help make sure students stay in touch, get to experience some of Montreal, and "increase fun."
