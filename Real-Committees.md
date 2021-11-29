@@ -7,7 +7,7 @@ This is a list of the committee in the lab. The idea is that each committee has 
 ### Onboarding: 
 Make sure all/new students are added to the various slack pages, computer servers, email lists, etc. 
 
-Members: 
+Members: Vincent
 
 
 ### Webpage:
