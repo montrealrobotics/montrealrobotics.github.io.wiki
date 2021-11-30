@@ -40,6 +40,10 @@ Keep the shared computers up to date and running in the lab. Also, create accoun
 
 Members:
 
+### Compute Canada:
+Manage Compute Canada accounts. Create accounts for new students. Create scripts to deploy code on Compute Canada clusters.
+
+Members: Ali H.
 
 ## Other committees
 
