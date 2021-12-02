@@ -1,5 +1,7 @@
 %% LIAM's LAST MINUTE SPACE SAVING TRICKS
+%% USE WITH CAUTION
 
+```
 \renewcommand{\baselinestretch}{.99}
 %%%%%%%float
 %\addtolength{\dbltextfloatsep}{-2mm}
@@ -15,3 +17,4 @@
 %\textwidth=496.3pt
 %\oddsidemargin=-15pt
 %\evensidemargin=-30pt
+```
