@@ -102,8 +102,12 @@ To build and see the website locally, and
 When you are ready to push your changes to the live website. 
 
 
-Once you are happy with your project website, let's add a reference to it from the main site. To do so, simply add a new `*.md` file into the `_projects` directory in the main website repo. You can use one of the existing ones as a templte. 
+Once you are happy with your project website, let's add a reference to it from the main site. To do so, simply add a new `*.md` file into the `_projects` directory in the main website repo. You can use one of the existing ones as a template. 
 
+
+### Adding a new event
+
+Simply add a new *.md file into the `_events` directory. You can use one of the existing ones as a template. 
 
 
 ### Adding a news item
