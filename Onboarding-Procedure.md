@@ -1,4 +1,9 @@
+Current maintainer: Liam and Glen
 
-
-
-Current maintainer: Liam 
+There are a handful of systems to get access to when you join the lab.
+1. Get access to the Real Slack. This is where most of the lab communication occurs.
+2. Get added to real@iro.umontreal.ca so you receive announcements related to the lab.
+3. Get access to Compute Canada.
+4. Getting access to the lab space. You may need to organize what desk will be assigned to the student.
+5. Getting on the lab wifi (DuckieTown), which is helpful for printing and accessing robot hardware.
+6. Get access to some computers in the lab.
