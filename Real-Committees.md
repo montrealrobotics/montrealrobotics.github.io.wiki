@@ -11,7 +11,7 @@ Members: Vincent
 
 
 ### Webpage:
-Keep the webpage up to date and consider how to improve the website to serve the lab better.
+Keep the webpage up to date with new papers, news and students and consider how to improve the website to serve the lab better.
 
 Members: 
 
@@ -36,7 +36,7 @@ Keep track of the lab coffers. Things need money. Consider applying to different
 Members: Liam, Glen
 
 ### Computer Maintenance:
-Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers.
+Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers. Consider if we need additional compute resources for our special hardware (robots).
 
 Members:
 
@@ -44,6 +44,11 @@ Members:
 Manage Compute Canada accounts. Create accounts for new students. Create scripts to deploy code on Compute Canada clusters.
 
 Members: Ali H.
+
+### Robotics and ML Seminar:
+Manage and organize the REAL seminar. Contact potential presenters. Organize the schedule for presenters. Promote the seminar.
+
+Members:
 
 ## Other committees
 
