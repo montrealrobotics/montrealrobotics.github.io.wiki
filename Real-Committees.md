@@ -48,7 +48,7 @@ Members: Ali H.
 ### Robotics and ML Seminar:
 Manage and organize the REAL seminar. Contact potential presenters. Organize the schedule for presenters. Promote the seminar.
 
-Members:
+Members: Manfred, Ali H, Glen
 
 ## Other committees
 
