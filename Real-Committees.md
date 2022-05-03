@@ -45,7 +45,7 @@ Summary: Keep track of the lab coffers. Things need money. Consider applying to 
 
 Hours/week: 4 (feels like 40...)
 
-Members: Liam, Glen, Ali
+Members: Liam, Glen, Ali H.
 
 ### Computer Maintenance:
 Summary: Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers. Consider if we need additional compute resources for our special hardware (robots).
