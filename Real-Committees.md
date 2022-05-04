@@ -38,7 +38,7 @@ Summary: Keep track of the hardware in the lab. What state the hardware is in, c
 
 Hours/week: 0.5
 
-Member: ??
+Member: Manfred
 
 ### Funding: 
 Summary: Keep track of the lab coffers. Things need money. Consider applying to different grants depending on the cost/benefit of success on applications. Prepare for yearly NSERC rounds, etc. Maybe also look into how to get more grants for international students.
