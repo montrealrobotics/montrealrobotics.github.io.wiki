@@ -9,7 +9,7 @@ Summary: Make sure all/new students are added to the various slack pages, comput
 
 Hours/week: 1 
 
-Members: Vincent
+Members: Vincent, Simon
 
 
 ### Webpage:
@@ -17,28 +17,28 @@ Summary: Keep the webpage up to date with new papers, news and students and cons
 
 hours/week: 1
 
-Members: ??
+Members: Ali K, Dishank
 
 ### Media and promotion:
 Summary: Help promote the great work the lab is doing via, twitter, blog posts, encourage workshops, etc.
 
-Hours/week: 2
+Hours/week: 1
 
-Members: Dishank
+Members: Dishank, Glen
 
 ### Social:
 Summary: Plan events for the group. The idea is to help make sure students stay in touch, get to experience some of Montreal, and "increase the fun."
 
 Hours/week: 0.5
 
-Members: ??
+Members: Ali K, Charlie
 
 ### Hardware:
 Summary: Keep track of the hardware in the lab. What state the hardware is in, create documentation for the hardware, etc. Also, look into ordering requested and approved hardware.
 
 Hours/week: 0.5
 
-Member: Manfred
+Member: Manfred, Simon
 
 ### Funding: 
 Summary: Keep track of the lab coffers. Things need money. Consider applying to different grants depending on the cost/benefit of success on applications. Prepare for yearly NSERC rounds, etc. Maybe also look into how to get more grants for international students.
@@ -52,14 +52,14 @@ Summary: Keep the shared computers up to date and running in the lab. Also, crea
 
 Hours/Week: 1
 
-Members:
+Members: Miguel, Florian
 
 ### Compute Canada:
 Summary: Manage Compute Canada accounts. Create accounts for new students. Create scripts to deploy code on Compute Canada clusters.
 
 Hours/Week: 1
 
-Members: Ali H.
+Members: Ali H., Charlie
 
 ### Robotics and ML Seminar:
 Summary: Manage and organize the REAL seminar. Contact potential presenters. Organize the schedule for presenters. Promote the seminar.
