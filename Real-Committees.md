@@ -31,7 +31,7 @@ Summary: Plan events for the group. The idea is to help make sure students stay 
 
 Hours/week: 0.5
 
-Members: Ali K, Charlie
+Members: Ali K, Charlie, Mostafa
 
 ### Hardware:
 Summary: Keep track of the hardware in the lab. What state the hardware is in, create documentation for the hardware, etc. Also, look into ordering requested and approved hardware.
@@ -59,7 +59,7 @@ Summary: Manage Compute Canada accounts. Create accounts for new students. Creat
 
 Hours/Week: 1
 
-Members: Ali H., Charlie
+Members: Ali H., Charlie, Mostafa
 
 ### Robotics and ML Seminar:
 Summary: Manage and organize the REAL seminar. Contact potential presenters. Organize the schedule for presenters. Promote the seminar.
