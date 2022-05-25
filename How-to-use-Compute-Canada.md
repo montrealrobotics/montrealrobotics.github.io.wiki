@@ -20,13 +20,13 @@ It’s recommended that you store all your files according to the following:
     * Datasets at: `~/projects/def-lpaull/Datasets`.
     * Singularity images at: `~/projects/def-lpaull/Singularity`.
 
-5. Go over [this tutorial](https://github.com/SIMEXP/tutorials/blob/master/HPC_use/How_to_use_compute_canada.md) to submit your first job. You will need to change: `#SBATCH --account=def-pbellec` to: `#SBATCH --account=def-gberseth` (or `def-lpaull` if on Liam's account).
+5. Go over [Your First Job](#your-first-job-tutorial) to submit your first job. Then go over [Containerization](#containerization).
 
 6. Your supervisor can have multiple accounts. Both Liam and Glen have default accounts begining with `def-` (`def-gberseth` and `def-lpaull`). Those accounts usually are not associated with any project-specific allocations. Your supervisor might also have an account the begins with `rrg-`. Those accounts are a resultant of winning resource allocation competitions, and should be used as much as possible.
 
 7. As a general rule, `def` accounts do not have a GPU allocation, meaning you will wait long times to get your job to run on a CPU/GPU node. `rrg` accounts can have GPU, CPU, or a mix of both as allocations. If your supervisor only has GPU allocation for their `rrg` account, you **must** use a GPU when running a job as CPU-only jobs will result in error messages.
 
-8. Congratulations! You’ve successfully submitted your first job! You can learn more about Compute Canada on the main [wiki page](https://docs.computecanada.ca/wiki/Getting_started).
+8. Congratulations! You’ve successfully submitted your first jobs! You can learn more about Compute Canada on the main [wiki page](https://docs.computecanada.ca/wiki/Getting_started).
 
 # Your First Job (tutorial)
 
