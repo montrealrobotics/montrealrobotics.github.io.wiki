@@ -169,7 +169,7 @@ Just insert the following in your `.sh` job script
 <img src="slackMail.png" width="300">
 
 
-# Using Singularity
+# Using Singularity (now known as Apptainer)
 
 You may need to use singularity to run your jobs. The image files should either have a `.simg` or `.sif` filetype. Details on using Singularity can be found [here](https://docs.computecanada.ca/wiki/Singularity).
 
