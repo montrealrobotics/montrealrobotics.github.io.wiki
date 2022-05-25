@@ -75,6 +75,21 @@ squeue -u <user_name>
 5. When it is done, the output will be available in a file called `slurm-<id_of_job>
 .out`
 
+# Singularity / Apptainer
+
+Singularity is a "super docker" system. A single image contains everything required to run your script on Compute Canada. It is now known as Apptainer.
+
+## Installing Apptainer
+
+1. Go find an appropriate [release](https://github.com/apptainer/apptainer/releases)
+2.
+    ```
+    export VERSION=1.0.2 && # adjust this as necessary \
+    wget https://github.com/apptainer/apptainer/releases/download/v${VERSION}/apptainer-${VERSION}.tar.gz && \
+    tar -xzf apptainer-${VERSION}.tar.gz && \
+    cd apptainer
+    ```
+
 ## Launch a parrallelized containerized app
 
 [Docker](https://docs.docker.com/) is a common and powerfull tool to bundle or "containerize" application into a virtual environment. This will help you to deploy easilly your work, without worrying about the environment where it will be used.
