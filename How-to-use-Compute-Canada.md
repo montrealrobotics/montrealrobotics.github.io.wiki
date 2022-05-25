@@ -203,23 +203,6 @@ and create in the home folder a file `params` that will be used later
     #SBATCH --mail-type=BEGIN
     #SBATCH --mail-type=END
     ```
-    
-    <img src="slackMail.png" width="300">
-
-
-# Using Singularity (now known as Apptainer)
-
-You may need to use singularity to run your jobs. The image files should either have a `.simg` or `.sif` filetype. Details on using Singularity can be found [here](https://docs.computecanada.ca/wiki/Singularity).
-
-## Creating a Singularity Image
-If you have a docker image that you would like to run on the cluster, it needs to be converted into a Singularity image. Docker cannot run on the cluster as it allows root access to non-root users!
-
-To convert a docker image to singularity:
-1. Create your local docker image that runs your code. **This image should not have non-root users**. Singularity can only access environment variables that are set by root.
-2. Run `docker images` to get the `tag` and `repository`.
-3. Run the following command to create a singularity image: `sudo SINGULARITY_NOHTTPS=1 singularity build <image-name>.sif docker-daemon://<repository>:<tag>`
-4. Upload the singularity image to compute canada and you’re good to go!
-
 
 # Example Job Script:
 ```
