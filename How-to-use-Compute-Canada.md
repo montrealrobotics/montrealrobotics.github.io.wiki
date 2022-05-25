@@ -106,18 +106,22 @@ for i in range(int(sys.argv[1]), int(sys.argv[2])):
     print(i)
     time.sleep(10) 
 ```
-You can test it with `python 1 10` and it should output all the numbers from 1 to 10 after 100s
+You can test it with `python3 par_job.py 1 10` and it should output all the numbers from 1 to 10 after 100s
 
 2. Build a docker image for your script
     Dockerfile:
     ```
-    FROM python3
+    FROM python:3.9-buster
     COPY par_job.py .
-    ENTRYPOINT par_job.py
+    ENTRYPOINT ["python3", "par_job.py"]
     ```
     Build:
     ```
     docker build -t parjob .
+    ```
+    Trial run:
+    ```
+    docker run -it parjob 1 10
     ```
 
 3. Test your script inside the container
