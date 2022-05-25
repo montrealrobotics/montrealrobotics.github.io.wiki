@@ -112,6 +112,7 @@ Singularity is a "super docker" system. A single image contains everything requi
     Dockerfile:
     ```
     FROM python:3.9-buster
+    WORKDIR workdir 
     COPY par_job.py .
     ENTRYPOINT ["python3", "par_job.py"]
     ```
@@ -127,21 +128,20 @@ Singularity is a "super docker" system. A single image contains everything requi
 3. Transform your Docker image into an Apptainer image
     ```
     sudo APPTAINER_NOHTTPS=1 apptainer build parjob.sif docker-daemon://parjob:latest
+    sudo chmod 777 parjob.sif
     ```
 
 4. Run `par_job.py` inside the Apptainer image
     ```
-    singularity --quiet exec anaconda3.simg python par_job.py 1 10
+    singularity run parjob.sif 1 10
     ```
-    Note that even though you defined an `ENTRYPOINT` inside the Docker image, Apptainer doesn't care. You can tell it to run bare python3 instead
+    Notice that this only works if you're in the same directory where you built the Singularity image: running singularity automatically mounts your directory, so it finds the `par_job.py` script there. Really, you should use
     ```
-    singularity --quiet exec parjob.sif python3
+    singularity exec parjob.sif python3 /workdir/par_job.py 1 10
     ```
-
-    By default, singularity will mount your home inside the container. You can check that `par_job.py` is indeed inside the container
+    Similarly, you can run `bash` to explore the contents of the image.
     ```
-    singularity --quiet shell parjob.sif
-    ls
+    singularity exec parjob.sif bash
     ```
 
 5. Transfer the singularity image from your computer to narval `~/project/def-lpaull/<user_name>/`
@@ -159,7 +159,7 @@ and create in the home folder a file `params` that will be used later
     91 100
     ```
 
-5. We will submit a whole batch of job with just one script `simple_ar_job.sh`. This will allows us to run our application in parrallel through many nodes on computecanada.
+5. We will submit a whole batch of job with just one script `simple_ar_job.sh`. This will allows us to run our application in parrallel through many nodes on computecanada. DON'T FORGET TO CHANGE `<user_name>`!
     ```
     #!/bin/bash
     #SBATCH --time=00:20:00
