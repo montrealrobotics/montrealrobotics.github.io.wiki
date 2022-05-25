@@ -11,7 +11,7 @@
 
     ![image](https://user-images.githubusercontent.com/31974070/170354305-c9097d02-419e-4b2f-9dfa-8939e8311606.png)
 
-    It'll ask you to log in a billion times, but once you're fully logged in, you're done. You can now transfer files from CCDB to your machine.
+    It'll ask you to log in a billion times, but once you're fully logged in, you're done. You can now transfer files from CCDB to your machine and vice versa.
 
 
 4. Files are stored in a certain way on Compute Canada. You can learn more about it [here](https://docs.computecanada.ca/wiki/Storage_and_file_management). 
