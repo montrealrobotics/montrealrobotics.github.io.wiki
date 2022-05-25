@@ -75,7 +75,12 @@ squeue -u <user_name>
 5. When it is done, the output will be available in a file called `slurm-<id_of_job>
 .out`
 
-# Singularity / Apptainer
+# Containerization
+
+Since you can't access the internet from CCDB, you need to containerize all your dependencies.
+
+[Docker](https://docs.docker.com/) is a common and powerfull tool to bundle or "containerize" application into a virtual environment. This will help you to deploy easilly your work, without worrying about the environment where it will be used.
+You can't use docker on HPCs because you need admin rights to run it, but [singularity](http://singularity.lbl.gov/) doesn't need sudo rights.
 
 Singularity is a "super docker" system. A single image contains everything required to run your script on Compute Canada. It is now known as Apptainer.
 
@@ -90,12 +95,7 @@ Singularity is a "super docker" system. A single image contains everything requi
     cd apptainer
     ```
 
-## Launch a parrallelized containerized app
-
-[Docker](https://docs.docker.com/) is a common and powerfull tool to bundle or "containerize" application into a virtual environment. This will help you to deploy easilly your work, without worrying about the environment where it will be used.
-You can't use docker on HPCs because you need admin rights to run it, but [singularity](http://singularity.lbl.gov/) doesn't need sudo rights.
-
-Before continuing this tutorial, you should [install singularity on your computer](https://singularity.lbl.gov/install-linux) (>=2.5.2).
+## Submit a simple Apptainer job
 
 1. Create a single python script `par_job.py` inside you home `~/` that will output number from *a* to *b*, every 10s
 ```
