@@ -54,4 +54,4 @@ cd $SLURM_TMPDIR/continual-semantic-segmentation
 singularity exec --nv --home $SLURM_TMPDIR /home/$USER/projects/def-lpaull/$USER/singularity_image.sif python train.py --configurations
 ```
 
-**Maintainer:** Ali Harakeh
+**Maintainer:** Ali Harakeh, Charlie Gauthier
