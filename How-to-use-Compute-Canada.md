@@ -53,7 +53,7 @@ A serial job is not parrallelized, and is the simplest type of job.
 ```
 #!/bin/bash
 #SBATCH --time=00:01:00
-#SBATCH --account=def-pbellec
+#SBATCH --account=def-lpaull
 echo 'Hello HPC world !'
 sleep 5s
 ```
