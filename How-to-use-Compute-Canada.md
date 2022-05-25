@@ -108,10 +108,17 @@ for i in range(int(sys.argv[1]), int(sys.argv[2])):
 ```
 You can test it with `python 1 10` and it should output all the numbers from 1 to 10 after 100s
 
-2. Download a container online (on [shub](https://singularity-hub.org/) so you can use it to launch your script inside it
-```
-singularity pull --name anaconda3.simg shub://mjstealey/anaconda3
-```
+2. Build a docker image for your script
+    Dockerfile:
+    ```
+    FROM python3
+    COPY par_job.py .
+    ENTRYPOINT par_job.py
+    ```
+    Build:
+    ```
+    docker build -t parjob .
+    ```
 
 3. Test your script inside the container
 ```
