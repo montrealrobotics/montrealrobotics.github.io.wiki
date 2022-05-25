@@ -124,18 +124,27 @@ You can test it with `python3 par_job.py 1 10` and it should output all the numb
     docker run -it parjob 1 10
     ```
 
-3. Test your script inside the container
-```
-singularity --quiet exec anaconda3.simg python par_job.py 1 10
-```
+3. Transform your Docker image into an Apptainer image
+    ```
+    sudo APPTAINER_NOHTTPS=1 apptainer build parjob.sif docker-daemon://parjob:latest
+    ```
 
-By default, singularity will mount your home inside the container. You can check that `par_job.py` is indeed inside the container
-```
-singularity --quiet shell anaconda3.simg
-ls
-```
+4. Run `par_job.py` inside the Apptainer image
+    ```
+    singularity --quiet exec anaconda3.simg python par_job.py 1 10
+    ```
+    Note that even though you defined an `ENTRYPOINT` inside the Docker image, Apptainer doesn't care. You can tell it to run bare python3 instead
+    ```
+    singularity --quiet exec parjob.sif python3
+    ```
 
-4. Transfer the singularity image `anaconda3.simg` from your computer to cedar `~/project/rrg-pbellec/<user_name>/`
+    By default, singularity will mount your home inside the container. You can check that `par_job.py` is indeed inside the container
+    ```
+    singularity --quiet shell parjob.sif
+    ls
+    ```
+
+5. Transfer the singularity image from your computer to narval `~/project/def-lpaull/<user_name>/`
 and create in the home folder a file `params` that will be used later
 ```
 1 10
@@ -150,24 +159,24 @@ and create in the home folder a file `params` that will be used later
 91 100
 ```
 
-5. We will submit a whole batch of job with just one script `simple_ar_job.sh`. This will allows us to run our application in parrall through many nodes on computecanada.
+5. We will submit a whole batch of job with just one script `simple_ar_job.sh`. This will allows us to run our application in parrallel through many nodes on computecanada.
 ```
 #!/bin/bash
 #SBATCH --time=00:20:00
-#SBATCH --account=rrg-pbellec
+#SBATCH --account=def-lpaull
 #SBATCH --array=1-10
 
 module load singularity/3.4
 PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)
 echo $PARAMS
 
-singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts anaconda3.simg python /scripts/par_job.py ${PARAMS[0]} ${PARAMS[1]}
+singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/scripts parjob.sif python /scripts/par_job.py ${PARAMS[0]} ${PARAMS[1]}
 ```
 The line `#SBATCH --array=1-10` tells you that this is a [job array](https://docs.computecanada.ca/wiki/Running_jobs#Array_job) and you specify here that you will run 10 parrallel jobs. Using `--array=1-10%2` tells you that you want no more than 2 jobs running in parrallel, `--array=1-10:2` is equivalent to `--array=1,3,5,7,9`.
 
 `PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)` is used to read all the parameters that you want to pass to the python script from the file `params`.
 
-The option `singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts` allows you to mount the directory on your host `~/projects/rrg-pbellec/<user_name>/` to the directory on the container `/scripts`.
+The option `singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts` allows you to mount the directory on your host `~/projects/def-lpaull/<user_name>/` to the directory on the container `/scripts`.
 
 6. Now you can submit the script to SLURM !
 
