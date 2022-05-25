@@ -82,7 +82,7 @@ Singularity is a "super docker" system. A single image contains everything requi
 ## Installing Apptainer
 
 1. Go find an appropriate [release](https://github.com/apptainer/apptainer/releases)
-2.
+2. If it's a `.deb` or `.rpm` or other app image, you can just run it. Otherwise, 
     ```
     export VERSION=1.0.2 && # adjust this as necessary \
     wget https://github.com/apptainer/apptainer/releases/download/v${VERSION}/apptainer-${VERSION}.tar.gz && \
