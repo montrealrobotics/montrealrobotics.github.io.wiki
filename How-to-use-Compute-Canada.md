@@ -98,15 +98,15 @@ Singularity is a "super docker" system. A single image contains everything requi
 ## Submit a simple Apptainer job
 
 1. Create a single python script `par_job.py` inside you home `~/` that will output number from *a* to *b*, every 10s
-```
-import sys
-import time
+    ```
+    import sys
+    import time
 
-for i in range(int(sys.argv[1]), int(sys.argv[2])):
-    print(i)
-    time.sleep(10) 
-```
-You can test it with `python3 par_job.py 1 10` and it should output all the numbers from 1 to 10 after 100s
+    for i in range(int(sys.argv[1]), int(sys.argv[2])):
+        print(i)
+        time.sleep(10) 
+    ```
+    You can test it with `python3 par_job.py 1 10` and it should output all the numbers from 1 to 10 after 100s
 
 2. Build a docker image for your script
     Dockerfile:
@@ -146,50 +146,50 @@ You can test it with `python3 par_job.py 1 10` and it should output all the numb
 
 5. Transfer the singularity image from your computer to narval `~/project/def-lpaull/<user_name>/`
 and create in the home folder a file `params` that will be used later
-```
-1 10
-11 20
-21 30
-31 40
-41 50
-51 60
-61 70
-71 80
-81 90
-91 100
-```
+    ```
+    1 10
+    11 20
+    21 30
+    31 40
+    41 50
+    51 60
+    61 70
+    71 80
+    81 90
+    91 100
+    ```
 
 5. We will submit a whole batch of job with just one script `simple_ar_job.sh`. This will allows us to run our application in parrallel through many nodes on computecanada.
-```
-#!/bin/bash
-#SBATCH --time=00:20:00
-#SBATCH --account=def-lpaull
-#SBATCH --array=1-10
+    ```
+    #!/bin/bash
+    #SBATCH --time=00:20:00
+    #SBATCH --account=def-lpaull
+    #SBATCH --array=1-10
+    
+    module load singularity/3.4
+    PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)
+    echo $PARAMS
+    
+    singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/scripts parjob.sif python /scripts/par_job.py ${PARAMS[0]} ${PARAMS[1]}
+    ```
+    The line `#SBATCH --array=1-10` tells you that this is a [job array](https://docs.computecanada.ca/wiki/Running_jobs#Array_job) and you specify here that you will run 10 parrallel jobs. Using `--array=1-10%2` tells you that you want no more than 2 jobs running in parrallel, `--array=1-10:2` is equivalent to `--array=1,3,5,7,9`.
 
-module load singularity/3.4
-PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)
-echo $PARAMS
+    `PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)` is used to read all the parameters that you want to pass to the python script from the file `params`.
 
-singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/scripts parjob.sif python /scripts/par_job.py ${PARAMS[0]} ${PARAMS[1]}
-```
-The line `#SBATCH --array=1-10` tells you that this is a [job array](https://docs.computecanada.ca/wiki/Running_jobs#Array_job) and you specify here that you will run 10 parrallel jobs. Using `--array=1-10%2` tells you that you want no more than 2 jobs running in parrallel, `--array=1-10:2` is equivalent to `--array=1,3,5,7,9`.
-
-`PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)` is used to read all the parameters that you want to pass to the python script from the file `params`.
-
-The option `singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts` allows you to mount the directory on your host `~/projects/def-lpaull/<user_name>/` to the directory on the container `/scripts`.
+    The option `singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts` allows you to mount the directory on your host `~/projects/def-lpaull/<user_name>/` to the directory on the container `/scripts`.
 
 6. Now you can submit the script to SLURM !
 
 7. When your jobs is running, check the process for one job in one of the node by running
-```
-srun --jobid <job_id> --pty htop -u <user_name>
-```
-`srun` will allow you to run something (in our case `htop`) in parrallel.
+    ```
+    srun --jobid <job_id> --pty htop -u <user_name>
+    ```
+    `srun` will allow you to run something (in our case `htop`) in parrallel.
 
 8. When the jobs are finished, check the log and all the `slurm-<jobid>.out`
-```
-seff <job_id>
-```
+    ```
+    seff <job_id>
+    ```
 
 It is possible to allow slack to send you notifications when a job is running, finished etc.. 
 First create a mail in slack in `preferences` under `messages and media` section.
