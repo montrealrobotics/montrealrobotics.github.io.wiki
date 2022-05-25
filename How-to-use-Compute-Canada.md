@@ -75,7 +75,9 @@ squeue -u <user_name>
 5. When it is done, the output will be available in a file called `slurm-<id_of_job>
 .out`
 
-# Containerization
+# Containerization 
+
+<This section is adapted from [this](https://github.com/SIMEXP/tutorials/blob/master/HPC_use/How_to_use_compute_canada.md).>
 
 Since you can't access the internet from CCDB, you need to containerize all your dependencies.
 
