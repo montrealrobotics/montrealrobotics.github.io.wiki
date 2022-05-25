@@ -165,20 +165,23 @@ and create in the home folder a file `params` that will be used later
     #SBATCH --time=00:20:00
     #SBATCH --account=def-lpaull
     #SBATCH --array=1-10
-    
-    module load singularity/3.4
+        
+    module load singularity/3.8
     PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)
     echo $PARAMS
     
-    singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/scripts parjob.sif python /scripts/par_job.py ${PARAMS[0]} ${PARAMS[1]}
+    singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/output parjob.sif python3 /workdir/par_job.py ${PARAMS[0]} ${PARAMS[1]}
     ```
     The line `#SBATCH --array=1-10` tells you that this is a [job array](https://docs.computecanada.ca/wiki/Running_jobs#Array_job) and you specify here that you will run 10 parrallel jobs. Using `--array=1-10%2` tells you that you want no more than 2 jobs running in parrallel, `--array=1-10:2` is equivalent to `--array=1,3,5,7,9`.
 
     `PARAMS=$(cat params | head -n $SLURM_ARRAY_TASK_ID| tail -n 1)` is used to read all the parameters that you want to pass to the python script from the file `params`.
 
-    The option `singularity --quiet exec -B ~/projects/rrg-pbellec/<user_name>/:/scripts` allows you to mount the directory on your host `~/projects/def-lpaull/<user_name>/` to the directory on the container `/scripts`.
+    The option `singularity --quiet exec -B ~/projects/def-lpaull/<user_name>/:/output` allows you to mount the directory on your host `~/projects/def-lpaull/<user_name>/` to the directory on the container `/output`. In a real job, you could bind it inside `/workdir/` so that your script can write to it.
 
 6. Now you can submit the script to SLURM !
+    ```
+    sbatch simple_ar_job.sh
+    ```
 
 7. When your jobs is running, check the process for one job in one of the node by running
     ```
@@ -191,17 +194,17 @@ and create in the home folder a file `params` that will be used later
     seff <job_id>
     ```
 
-It is possible to allow slack to send you notifications when a job is running, finished etc.. 
-First create a mail in slack in `preferences` under `messages and media` section.
-Then, you can use the provided email address to let SLURM send you notifications in slack (it will be sent by the *slackbot*).
-Just insert the following in your `.sh` job script
-```
-#SBATCH --mail-user=XXXX@simexp.slack.com 
-#SBATCH --mail-type=BEGIN
-#SBATCH --mail-type=END
-```
-
-<img src="slackMail.png" width="300">
+    It is possible to allow slack to send you notifications when a job is running, finished etc.. 
+    First create a mail in slack in `preferences` under `messages and media` section.
+    Then, you can use the provided email address to let SLURM send you notifications in slack (it will be sent by the *slackbot*).
+    Just insert the following in your `.sh` job script
+    ```
+    #SBATCH --mail-user=XXXX@simexp.slack.com 
+    #SBATCH --mail-type=BEGIN
+    #SBATCH --mail-type=END
+    ```
+    
+    <img src="slackMail.png" width="300">
 
 
 # Using Singularity (now known as Apptainer)
