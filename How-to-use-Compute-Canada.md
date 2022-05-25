@@ -3,7 +3,7 @@
 
 2. Once your account has been approved, you should be able to SSH into the Compute Canada cluster. Assuming you’re attempting to login onto Narval, the command would be: `ssh {your-username}@narval.computecanada.ca`. For information on computing clusters, you can search for the hostname on this [wiki](https://docs-dev.computecanada.ca/wiki/Compute_Canada_Documentation#gsc.tab=0).
 
-3. Now set up [Globus](https://docs.globus.org/how-to/get-started/) so you can transfer files.
+3. Now set up [Globus](https://docs.globus.org/how-to/get-started/) so you can transfer files. Start by creating an account (probably use your Google account since UdeM/Mila aren't recognized by Globus). Then, go [here](http://globus.computecanada.ca/) and log in. Download [Globus Connect Personnal](https://www.globus.org/globus-connect-personal) and set it up on your machine. Give it a few minutes, and then refresh the web app: your endpoint should show up.
 
 4. Files are stored in a certain way on Compute Canada. You can learn more about it [here](https://docs.computecanada.ca/wiki/Storage_and_file_management). 
 It’s recommended that you store all your files according to the following:
