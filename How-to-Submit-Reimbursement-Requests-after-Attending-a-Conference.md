@@ -10,7 +10,7 @@ It would be best if you kept all your original invoices and original boarding pa
 > * Original boarding passes.
 > * Information on the activity (copy of the program of the symposium or conference, invitation, emails, etc.)
 3. **Do not send food invoices/receipts.** Per diem rates are 50 CAD for local (in-canada) travel and 70 CAD for international travel per day.
-3. Send all the information in a single PDF to [laurensg@iro.umontreal.ca](mailto:laurensg@iro.umontreal.ca) with a CC to Liam/Glen (whoever is paying you back).
+4. Send all the information in a single PDF to [laurensg@iro.umontreal.ca](mailto:laurensg@iro.umontreal.ca) with a CC to Liam/Glen (whoever is paying you back).
 
 
 # Mila Reimbursement Process
