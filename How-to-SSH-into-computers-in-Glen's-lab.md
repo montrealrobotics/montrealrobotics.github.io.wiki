@@ -1,6 +1,6 @@
 # General setup
 
-Currently, the computers are hooked up to a network managed by DIRO. We are unable to directly port forward them, or setup our own login node at the moment. 
+Currently, the computers are hooked up to a network managed by DIRO. We are unable to directly port forward them, or setup our own login node at the moment. This might change in the future.
 
 To access the machines, we must first SSH into DIRO's login node. We then SSH into our machines from there.
 
