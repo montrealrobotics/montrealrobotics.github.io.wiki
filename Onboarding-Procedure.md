@@ -5,6 +5,8 @@ There are a handful of systems to get access to when you join the lab.
 2. Get added to real@mila.quebec, so you receive announcements related to the lab (https://groups.google.com/a/mila.quebec/g/real/members).
 3. Get access to Compute Canada.
 4. Getting access to the lab space. You may need to organize what desk will be assigned to the student.
+  1. You also need to ask for a desk at Mila.
 5. Getting on the lab wifi (DuckieTown), which is helpful for printing and accessing robot hardware.
 6. Get access to some computers in the lab.
 7. Add yourself to the lab webpage.
+8. Get added to the lab calendar.
