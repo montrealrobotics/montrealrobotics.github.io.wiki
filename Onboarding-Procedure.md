@@ -6,7 +6,7 @@ There are a handful of systems to get access to when you join the lab.
 3. Get access to Compute Canada.
 4. Getting access to the lab space. You may need to organize what desk will be assigned to the student.
   1. You also need to ask for a desk at Mila.
-5. Getting on the lab wifi (DuckieTown), which is helpful for printing and accessing robot hardware.
+5. Getting on the lab wifi (DuckieTown), which is helpful for printing and accessing robot hardware. To do so, add your MAC address to the spreadsheet pinned to the #general channel on Slack, and tag @bencherr@iro.umontrea.ca in a comment.
 6. Get access to some computers in the lab.
 7. Add yourself to the [lab webpage](https://montrealrobotics.ca/people.html).
 8. Get added to the [lab calendar](https://calendar.google.com/calendar/embed?src=0bckhf24fe33t1uhe3d92qe41g%40group.calendar.google.com&ctz=America%2FToronto).
