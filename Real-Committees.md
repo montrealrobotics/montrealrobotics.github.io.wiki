@@ -17,14 +17,14 @@ Summary: Keep the webpage up to date with new papers, news and students and cons
 
 hours/week: 1
 
-Members: Ali K, Dishank
+Members: Ali K, Kaustubh
 
 ### Media and promotion:
 Summary: Help promote the great work the lab is doing via, twitter, blog posts, encourage workshops, etc.
 
 Hours/week: 1
 
-Members: Dishank, Glen
+Members: Mostafa, Glen
 
 ### Social:
 Summary: Plan events for the group. The idea is to help make sure students stay in touch, get to experience some of Montreal, and "increase the fun."
@@ -38,35 +38,53 @@ Summary: Keep track of the hardware in the lab. What state the hardware is in, c
 
 Hours/week: 0.5
 
-Member: Manfred, Simon
+Member: Manfred, Miguel, Kirsty
 
 ### Funding: 
 Summary: Keep track of the lab coffers. Things need money. Consider applying to different grants depending on the cost/benefit of success on applications. Prepare for yearly NSERC rounds, etc. Maybe also look into how to get more grants for international students.
 
 Hours/week: 4 (feels like 40...)
 
-Members: Liam, Glen, Ali H.
+Members: Liam, Glen, Ali H., Steven
 
 ### Computer Maintenance:
-Summary: Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers. Consider if we need additional compute resources for our special hardware (robots).
+Summary: Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers. Consider if we need additional compute resources for our special hardware (robots). Lab compute server.
 
 Hours/Week: 1
 
-Members: Miguel, Florian
+Members: Miguel, Kirsty, Roger, Simon
 
 ### Compute Canada:
 Summary: Manage Compute Canada accounts. Create accounts for new students. Create scripts to deploy code on Compute Canada clusters.
 
 Hours/Week: 1
 
-Members: Ali H., Charlie, Mostafa
+Members: Charlie, Mostafa, Kaustubh
 
-### Robotics and ML Seminar:
+### Robotics and ML Seminar/reading group:
 Summary: Manage and organize the REAL seminar. Contact potential presenters. Organize the schedule for presenters. Promote the seminar.
 
 Hours/week: 1
 
-Members: Manfred, Ali H, Glen
+Members: Manfred, Ali H, Glen, Adriana
+
+### Lab Maintence:
+Summary: schedule cleaning the lab
+
+Members: Glen, Liam, Charlie, Miguel
+
+### Feedback comittee
+Summary: Senior students give feedback on proposals and scholarship submissions
+
+### Spagettii throwing sessions
+Summary:
+
+Members: Charlie
+
+### Lab group meeting organization:
+Summary: 
+
+Members: 
 
 ## Other committees??
 
