@@ -76,12 +76,12 @@ Members: Glen, Liam, Charlie, Miguel
 ### Feedback committee
 Summary: Senior students give feedback on proposals and scholarship submissions
 
-Members: @Neo-X, Liam, Vincent
+Members: Glen, Liam, Vincent
 
 ### Spaghetti throwing sessions (REAL talk)
 Summary: Make sure people are scheduled to present. Update the meeting time for new terms if needed. Remind people about the meeting and who will be presenting.
 
-Members: Charlie, Roger
+Members: Charlie, Albert
 
 ### Lab group meeting organization:
 Summary: Make sure people are scheduled to present. Update the meeting time for new terms if needed. Remind people about the meeting and who will be presenting. 
