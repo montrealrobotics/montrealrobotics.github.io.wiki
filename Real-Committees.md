@@ -68,23 +68,30 @@ Hours/week: 1
 
 Members: Manfred, Ali H, Glen, Adriana
 
-### Lab Maintence:
-Summary: schedule cleaning the lab
+### Lab Maintenance:
+Summary: Schedule cleaning of the lab. Keep track of where the lab hardware is located, what condition it is in, and who is using it.
 
 Members: Glen, Liam, Charlie, Miguel
 
-### Feedback comittee
+### Feedback committee
 Summary: Senior students give feedback on proposals and scholarship submissions
 
-### Spagettii throwing sessions
-Summary:
+Members: @Neo-X, Liam, Vincent
 
-Members: Charlie
+### Spaghetti throwing sessions (REAL talk)
+Summary: Make sure people are scheduled to present. Update the meeting time for new terms if needed. Remind people about the meeting and who will be presenting.
+
+Members: Charlie, Roger
 
 ### Lab group meeting organization:
-Summary: 
+Summary: Make sure people are scheduled to present. Update the meeting time for new terms if needed. Remind people about the meeting and who will be presenting. 
 
-Members: 
+Members: Steven, Roger
+
+### Lab Retreat:
+Summary: We should plan a retreat once a year for us to gather, exchange ideas, socialize and discuss what what have learned this year and what we should work on next year.
+
+Members: Glen, Albert, Adriana, Liam
 
 ## Other committees??
 
