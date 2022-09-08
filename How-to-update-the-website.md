@@ -62,7 +62,7 @@ Please add a picture, too. Just commit it to the `/img/people` directory.
 
 ### Adding a new paper
 
-For your new paper to show up [on the publications page](https://montrealrobotics.ca/publications/), you simply need to add it to [the /_bibliography/papers.bib](https://github.com/montrealrobotics/montrealrobotics.github.io/blob/source/_bibliography/papers.bib) file. This is just like a normal .bib entry except you can also add other things like links to code slides etc. Here's an example:
+For your new paper to show up [on the publications page](https://montrealrobotics.ca/publications/), you simply need to add it to [the /_bibliography/papers.bib](https://github.com/montrealrobotics/montrealrobotics.github.io/blob/source/_bibliography/papers.bib) file. This is just like a normal .bib entry, except you can also add other things like links to code slides etc. Here's an example:
 
 ```
 @inproceedings{mu2016iros,
