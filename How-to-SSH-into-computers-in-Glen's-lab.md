@@ -119,7 +119,7 @@ Once this is done, you can copy your SSH key. If the key you will be using for t
 ```
 ssh-copy-id <<alias to the lab machine>>
 ```
-If you the key you are using is not in the default location, specify it with the `-i` argument;
+If the key you are using is not in the default location, specify it with the `-i` argument;
 ```
 ssh-copy-id <<alias to the lab machine>> -i <<location of your public key>>
 ```
