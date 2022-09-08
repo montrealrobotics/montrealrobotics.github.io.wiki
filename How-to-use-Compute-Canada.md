@@ -1,5 +1,5 @@
 # Getting Started
-1. Create a [CCDB account](https://www.computecanada.ca/research-portal/account-management/apply-for-an-account/). Ask your supervisor (Liam/Glen) to add you to their account using your account ID.
+1. Create a [CCDB account](https://www.computecanada.ca/research-portal/account-management/apply-for-an-account/). Ask your supervisor (Liam/Glen CCRI fju-421-02) to add you to their account using your account ID.
 
 2. Once your account has been approved, you should be able to SSH into the Compute Canada cluster. Assuming you’re attempting to login onto Narval, the command would be: `ssh {your-username}@narval.computecanada.ca`. For information on computing clusters, you can search for the hostname on this [wiki](https://docs-dev.computecanada.ca/wiki/Compute_Canada_Documentation#gsc.tab=0).
 
