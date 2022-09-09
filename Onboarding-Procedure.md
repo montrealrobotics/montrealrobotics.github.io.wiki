@@ -10,3 +10,4 @@ There are a handful of systems to get access to when you join the lab.
 6. Get access to some computers in the lab.
 7. Add yourself to the [lab webpage](https://montrealrobotics.ca/people.html). For instructions on how to do this see [here](https://github.com/montrealrobotics/montrealrobotics.github.io/wiki/How-to-update-the-website). 
 8. Get added to the [lab calendar](https://calendar.google.com/calendar/embed?src=0bckhf24fe33t1uhe3d92qe41g%40group.calendar.google.com&ctz=America%2FToronto).
+9. Join the #social channel on the REAL group Slack (as well as all the other channels of interest for you!)
