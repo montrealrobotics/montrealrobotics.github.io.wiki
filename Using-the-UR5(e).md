@@ -83,6 +83,7 @@ To connect to the real robot, you need to configure the networking. Connect to t
 Set/check the robot IP address by following these instructions:
 
 http://wiki.ros.org/universal_robot/Tutorials/Getting%20Started%20with%20a%20Universal%20Robot%20and%20ROS-Industrial
+
 ![unnamed](https://user-images.githubusercontent.com/11501425/192621653-d2e08c1f-d92c-4ac3-b986-d32de4a75c48.png)
 
 
