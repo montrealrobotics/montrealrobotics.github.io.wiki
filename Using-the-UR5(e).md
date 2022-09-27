@@ -57,7 +57,7 @@ e. If you havent tried it yet, please press the emergency stop button.
 
 You can either control the robot with either ROS or use the sockets of the robot directly.
 
-# Using ROS
+### Using ROS
 You will need to have ROS installed, at the REAL lab the current supported version is Noetic, install following the results here:
 
 http://wiki.ros.org/noetic/Installation/Ubuntu
@@ -94,11 +94,44 @@ On the PC side, the IP could be set to something like 192.168.1.101, subnet 255.
 
 ![unnamed (1)](https://user-images.githubusercontent.com/11501425/192621712-5f4af234-dc05-4eb6-98e9-ec958a5f04f9.png)
 
-To launch the real robot, use the command given in the readme for the ROS driver:
+#### Running the robot with Gazebo simulation
+To launch just the UR5(e) arm, where robot type is either ur5 or ur5e:
+```
+roslaunch ur_gazebo <robot_type>_bringup.launch
+```
+To launch the UR5(e) arm with a gripper, the robotiq gripper 85 is launched by default:
+```
+roslaunch ur_gazebo <robot_type>_bringup.launch gripper:=true
+```
+To launch the UR5(e) with the robotiq hand-e gripper:
+```
+roslaunch ur_gazebo <robot_type>_bringup.launch gripper:=true gripper_type:=robotiq_hande_gripper
+```
+Then to launch moveit, robot_type can be either:
+* ur5
+* ur5e
+* ur5_robotiq_85_gripper
+* ur5e_robotiq_85_gripper
+* ur5_robotiq_hande_gripper
+* ur5_robotiq_hande_gripper
+
+```
+roslaunch <robot_type>_moveit_config moveit_planning_execution.launch sim:=true
+```
+Then to launch rviz:
+```
+roslaunch <robot_type>_moveit_config moveit_rviz.launch
+```
+
+#### Running the real robot
+
+To launch just the UR5(e) arm:
 ```
 roslaunch ur_robot_driver <robot_type>_bringup.launch robot_ip:=<your_robot’s_IP>
 ```
-You can then launch moveit and rviz as before. 
+You can then launch moveit and rviz as before.
+
+#### Moving the robot with moveit
 The robot can be moved by using the motion planning integrated into Rviz. You should see an interactive marker on the robot’s end effector, in the form of a blue sphere with arrows, if it is not there, make sure that your fixed frame is set to base link
 
 ![unnamed (2)](https://user-images.githubusercontent.com/11501425/192621768-d7f6f8b2-aa09-498d-aa5e-2e65e0727d65.png)
@@ -124,7 +157,7 @@ Joints for the Robotiq hand-e gripper:
 
 ![unnamed (6)](https://user-images.githubusercontent.com/11501425/192621902-7d6d05cb-f8e0-41e2-9d68-f95c3c008e73.png)
 
-# Connecting via the sockets
+### Connecting via the sockets
 I have a friend from MSR send me his custom Python code for using the sockets (that’s gonna take a week or so to polish; I’ll update this section when I get it). In the meantime, we can use the public code from here:
 
 https://github.com/fgolemo/python-urx.git
@@ -140,7 +173,7 @@ Then try out the example script to see how it works, like:
 https://github.com/fgolemo/python-urx/blob/master/examples/simple.py
 
 ***!!! Note how almost all motor commands are in tool space (i.e. cartesian control of the end effector). !!!***
-### Known issues with this library:
+#### Known issues with this library:
 
 It’s sensitive to the starting position of the robot. Sometimes you’ll get a warning about “joint limits” or similar which is not true but only refers to the fact that the motion planner encountered a singularity.
 If you run the same script twice in rapid succession, only one of the two times will work. This is kinda expected behavior because the socket needs to reset between operations, which takes a second. An easy fix for this would be to add a while-try/catch block around the intialization and give it a few attempts with a second in between.
@@ -149,16 +182,16 @@ In this library, currently only the tool space commands (i.e. cartesian control)
 If you don’t wanna use a library or write your own socket connection, here’s a more low-level tutorial:
 https://www.zacobria.com/universal-robots-zacobria-forum-hints-tips-how-to/script-via-socket-connection/
 
-### How does it work?
+#### How does it work?
 The robot has its own programming language called “URScript” that has variables, loops, conditions, and …move functions. These can be sent in text to one of several sockets that’s open when the robot is started and not currently being moved by the touchscreen interface.
 
 URScript documentation: https://s3-eu-west-1.amazonaws.com/ur-support-site/62056/scriptManual.pdf
 (The interesting commands here are movec p.23, movej p.24, movel p.25, servoc p.28, servoj p.29, the last one being my favorite.)
 
-### Simulation
+#### Simulation
 TBD: more explanation here, actually set this up with example code
 
-### Resources:
+#### Resources:
 
 URDF for use in Gazebo, Pybullet, and Mujoco (also with gripper, see their readme): https://github.com/utecrobotics/ur5/tree/master/ur5_description/urdf
 Mujoco simulator: https://github.com/cxy1997/Robotiq-UR5
