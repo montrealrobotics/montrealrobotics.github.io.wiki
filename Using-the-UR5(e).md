@@ -74,7 +74,10 @@ For working with the real robot, we also need to install the new ROS UR driver. 
 
 https://github.com/UniversalRobots/Universal_Robots_ROS_Driver
 
-To use the UR5 with the robotiq gripper you should also clone this repo into your workspace:
+To use the UR5 with the robotiq gripper you should also clone the robotiq repo into your workspace:
+```
+git clone https://github.com/cambel/robotiq.git
+```
 
 You will need to copy the URcap to the robot’s polyscope and create a robot program by following the instructions given in the link. 
 
@@ -87,7 +90,8 @@ http://wiki.ros.org/universal_robot/Tutorials/Getting%20Started%20with%20a%20Uni
 ![unnamed](https://user-images.githubusercontent.com/11501425/192621653-d2e08c1f-d92c-4ac3-b986-d32de4a75c48.png)
 
 
-On the PC side, the IP could be set to something like 192.168.1.101, subnet 255.255.255.0 and default gateway 192.168.1.1.
+On the PC side, the IP could be set to something like 192.168.1.101, subnet 255.255.255.0 and default gateway 192.168.1.1
+
 ![unnamed (1)](https://user-images.githubusercontent.com/11501425/192621712-5f4af234-dc05-4eb6-98e9-ec958a5f04f9.png)
 
 To launch the real robot, use the command given in the readme for the ROS driver:
@@ -96,9 +100,11 @@ roslaunch ur_robot_driver <robot_type>_bringup.launch robot_ip:=<your_robot’s_
 ```
 You can then launch moveit and rviz as before. 
 The robot can be moved by using the motion planning integrated into Rviz. You should see an interactive marker on the robot’s end effector, in the form of a blue sphere with arrows, if it is not there, make sure that your fixed frame is set to base link
+
 ![unnamed (2)](https://user-images.githubusercontent.com/11501425/192621768-d7f6f8b2-aa09-498d-aa5e-2e65e0727d65.png)
 
-If there is no motion planning tree in the display section, it can be added by selecting ‘Add’ 
+If there is no motion planning tree in the display section, it can be added by selecting ‘Add’.
+
 ![unnamed (3)](https://user-images.githubusercontent.com/11501425/192621797-f7f50b03-e64b-4c84-bceb-3179b58f0762.png)
 
 Then select MotionPlanning.
@@ -107,12 +113,15 @@ The interactive marker on the robot can be used to move the robot, click ‘Plan
 
 Plans can also be created by moving the joint sliders in tab ‘Joints’. The joints listed will depend on the planning group that is selected, to plan for the UR, select planning group ‘arm’, for the gripper, select ‘manipulator’.
 Joints for the UR:
+
 ![unnamed (4)](https://user-images.githubusercontent.com/11501425/192621861-e1cf6b93-e3a9-4fa4-836c-8aff4986e473.png)
 
 Joints for the Robotiq 85 gripper:
+
 ![unnamed (5)](https://user-images.githubusercontent.com/11501425/192621875-c6b126b3-9e34-4e96-a9e4-a0bfa151fbeb.png)
 
 Joints for the Robotiq hand-e gripper:
+
 ![unnamed (6)](https://user-images.githubusercontent.com/11501425/192621902-7d6d05cb-f8e0-41e2-9d68-f95c3c008e73.png)
 
 # Connecting via the sockets
