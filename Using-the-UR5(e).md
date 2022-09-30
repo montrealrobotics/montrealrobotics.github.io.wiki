@@ -125,8 +125,7 @@ roslaunch <robot_type>_moveit_config moveit_rviz.launch
 
 Check out this video to see a demo of the robot being controlled by moveit in simulation:
 
-<video src="[LINK](https://user-images.githubusercontent.com/11501425/193080353-a98f2bbe-3411-4827-8b22-b3c3c5914315.mp4)" controls="controls" style="max-width: 730px;">
-</video>
+[![unnamed (8)](https://user-images.githubusercontent.com/11501425/193354713-6d5b1154-4490-4ec6-9c40-bd96ce5a53d0.png)](https://user-images.githubusercontent.com/11501425/193080353-a98f2bbe-3411-4827-8b22-b3c3c5914315.mp4)
 
 #### Running the real robot
 
