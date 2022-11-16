@@ -4,13 +4,13 @@
 * Stay out of the safety circle when the robot is powered on and deeeefinitely keep the touchscreen out of the safety circle. The robot is powerful enough to punch you in the face and break some bones.
 * Whatever you do, if you control the robot via the touchscreen or you control it via some remote software, the red emergency button always works. Just smack it, and the robot will instantly shut down and stop moving. This does not harm the robot in any way, so feel free to use it whenever. Test the button before starting to program the robot.
 * The arm has built-in safety features that halt the arm if it’s going too fast or if it’s pushing against something that has too much resistance (like when you set a goal point below the table, it will hit the table but then stop). However, it can still accelerate quickly and it can quickly smash into something before the safety mechanism comes on. So be sure to use it with low max velocity/low acceleration unless you know exactly what you’re doing.
-* The arm is always “stiff”, meaning the breaks in each joint are active by default. Don’t try to move the arm unless you are HOLDING the “freedrive” touchscreen button or the black little nubbin at the back of the touchpad panel (see below). Only then can you move the arm around, otherwise you damage the breaks.
+* The arm is always “stiff”, meaning the breaks in each joint are active by default. Don’t try to move the arm unless you are HOLDING the “freedrive” touchscreen button or the black little nubbin at the back of the touchpad panel (see below). Only then can you move the arm around; otherwise, you damage the brakes.
 * The max payload of the robot is 5kg, which is on top of its own mass. Meaning you can pick up and effortlessly move around objects of up to (5kg - weight_of_the_gripper).
 
 ## Process for Running a policy/model on the hardware
 For safety and best us of the hardware you need to get approved to try your code on the UR5 arm.
 1. You need to show that your policy is behaving well in the simulation. This includes sending a video to Glen or Kirsty so we can judge if the policy is acting reasonable enough to try on the hardware.
-2. You need to show that you understand how to use the safety featurea on the hardware. How to use the E-Stop, how to set the invisible safety boundaries for the robot, and describe what you have done in your code to avoid breaking the robot.
+2. You need to show that you understand how to use the safety features on the hardware. How to use the E-Stop, how to set the invisible safety boundaries for the robot, and describe what you have done in your code to avoid breaking the robot.
 3. You will need to run the policy on the robo-server simulator that models the real robot the best and uses an interface very similar to the real robot.
 4. You need to schedule time on the hardware. It is a limited resource, and we must share the hardware and not interfere with other people's experiments.
 
