@@ -8,11 +8,11 @@
 * The max payload of the robot is 5kg, which is on top of its own mass. Meaning you can pick up and effortlessly move around objects of up to (5kg - weight_of_the_gripper).
 
 ## Process for Running a policy/model on the hardware
-For safety and best us of the hardware you need to get approved to try your code on the UR5 arm.
-1. You need to show that your policy is behaving well in the simulation. This includes sending a video to Glen or Kirsty so we can judge if the policy is acting reasonable enough to try on the hardware.
+For safety and the best use of the hardware, you need to get approved to try your code on the UR5 arm.
+1. You must show that your policy behaves well in the simulation. This includes sending a video to Glen or Kirsty so we can judge if the policy is acting reasonably enough to try on the hardware.
 2. You need to show that you understand how to use the safety features on the hardware. How to use the E-Stop, how to set the invisible safety boundaries for the robot, and describe what you have done in your code to avoid breaking the robot.
-3. You will need to run the policy on the robo-server simulator that models the real robot the best and uses an interface very similar to the real robot.
-4. You need to schedule time on the hardware. It is a limited resource, and we must share the hardware and not interfere with other people's experiments.
+3. You will need to run the policy on the Robo-server simulator that models the real robot the best and uses an interface very similar to the real robot.
+4. You need to schedule time on the hardware. It is a limited resource; we must share the hardware and not interfere with other people's experiments.
 
 
 ## How to boot the controller + arm
