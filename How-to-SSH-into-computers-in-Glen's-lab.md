@@ -121,7 +121,7 @@ ssh-copy-id <<alias to the lab machine>>
 ```
 If the key you are using is not in the default location, specify it with the `-i` argument;
 ```
-ssh-copy-id <<alias to the lab machine>> -i <<location of your public key>>
+ssh-copy-id -i <<location of your public key>> <<alias to the lab machine>>
 ```
 
 The key copying utility will first ask for your login node password, and then your lab machine password.
