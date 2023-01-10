@@ -2,14 +2,14 @@ Maintainer: Liam/Glen
 
 # Committees and Groups
 
-This is a list of the committee in the lab. The idea is that each committee has more than one person, and each person is part of more than one committee to help us decentralize the work. Some committees may be more work than others, and we can work on load balancing. For now, there is a list, but we should also have a description of the responsibilities of each committee so we know the committee's scope.
+This is a list of the committee in the lab. The idea is that each committee has more than one person, and each is part of more than one committee to help us decentralize the work. Some committees may be more work than others, and we can work on load balancing. For now, there is a list, but we should also have a description of the responsibilities of each committee, so we know the committee's scope.
 
 ### Onboarding: 
 Summary: Make sure all/new students are added to the various slack pages, computer servers, email lists, etc. 
 
 Hours/week: 1 
 
-Members: Vincent, Simon
+Members: Simon
 
 
 ### Webpage:
@@ -45,7 +45,7 @@ Summary: Keep track of the lab coffers. Things need money. Consider applying to 
 
 Hours/week: 4 (feels like 40...)
 
-Members: Liam, Glen, Ali H., Steven
+Members: Liam, Glen, Steven
 
 ### Computer Maintenance:
 Summary: Keep the shared computers up to date and running in the lab. Also, create accounts for new students on the computers. Consider if we need additional compute resources for our special hardware (robots). Lab compute server.
@@ -69,14 +69,14 @@ Hours/week: 1
 Members: Manfred, Ali H, Glen, Adriana
 
 ### Lab Maintenance:
-Summary: Schedule cleaning of the lab. Keep track of where the lab hardware is located, what condition it is in, and who is using it.
+Summary: Schedule cleaning of the lab. Keep track of where the lab hardware is located, its condition, and who is using it.
 
 Members: Glen, Liam, Charlie, Miguel
 
 ### Feedback committee
 Summary: Senior students give feedback on proposals and scholarship submissions
 
-Members: Glen, Liam, Vincent
+Members: Glen, Liam
 
 ### Spaghetti throwing sessions (REAL talk)
 Summary: Make sure people are scheduled to present. Update the meeting time for new terms if needed. Remind people about the meeting and who will be presenting.
@@ -89,7 +89,7 @@ Summary: Make sure people are scheduled to present. Update the meeting time for 
 Members: Steven, Roger
 
 ### Lab Retreat:
-Summary: We should plan a retreat once a year for us to gather, exchange ideas, socialize and discuss what what have learned this year and what we should work on next year.
+Summary: We should plan a retreat once a year for us to gather, exchange ideas, socialize and discuss what we have learned this year and what we should work on next year.
 
 Members: Glen, Albert, Adriana, Liam
 
