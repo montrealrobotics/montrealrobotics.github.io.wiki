@@ -9,7 +9,7 @@ Summary: Make sure all/new students are added to the various slack pages, comput
 
 Hours/week: 1 
 
-Members: Simon
+Members: Simon, Ali K
 
 
 ### Webpage:
@@ -17,21 +17,21 @@ Summary: Keep the webpage up to date with new papers, news and students and cons
 
 hours/week: 1
 
-Members: Ali K, Kaustubh
+Members: Kaustubh
 
 ### Media and promotion:
 Summary: Help promote the great work the lab is doing via, twitter, blog posts, encourage workshops, etc.
 
 Hours/week: 1
 
-Members: Mostafa, Glen
+Members: Ali K, Mostafa, Glen
 
 ### Social:
 Summary: Plan events for the group. The idea is to help make sure students stay in touch, get to experience some of Montreal, and "increase the fun."
 
 Hours/week: 0.5
 
-Members: Ali K, Charlie, Mostafa
+Members: Charlie, Mostafa
 
 ### Hardware:
 Summary: Keep track of the hardware in the lab. What state the hardware is in, create documentation for the hardware, etc. Also, look into ordering requested and approved hardware.
@@ -66,7 +66,7 @@ Summary: Manage and organize the REAL seminar. Contact potential presenters. Org
 
 Hours/week: 1
 
-Members: Manfred, Ali H, Glen, Adriana
+Members: Manfred, Glen, Adriana
 
 ### Lab Maintenance:
 Summary: Schedule cleaning of the lab. Keep track of where the lab hardware is located, its condition, and who is using it.
