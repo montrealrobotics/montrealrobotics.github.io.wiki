@@ -42,7 +42,7 @@ Request access to lab computers.
 Add yourself to the [lab webpage](https://montrealrobotics.ca/people.html). Follow the instructions [on this wiki page](https://github.com/montrealrobotics/montrealrobotics.github.io/wiki/How-to-update-the-website).
 
 ### 8. Lab Calendar Access
-Get added to the [lab calendar](https://calendar.google.com/calendar/embed?src=0bckhf24fe33t1uhe3d92qe41g%40group.calendar.google.com&ctz=America%2FToronto).
+Contact Liam to get access to the lab calendar.
 
 ### 9. REAL Group Slack Channels
 Join the #social channel on the REAL group Slack, as well as any other channels of interest.
