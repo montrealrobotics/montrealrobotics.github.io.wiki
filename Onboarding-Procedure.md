@@ -23,7 +23,7 @@ There are a handful of systems you need to get access to when you join the lab. 
 Join the [Robotics Montreal Slack](robotics-montreal.slack.com) for lab communication.
 
 ### 2. Lab Email Group
-Get added to real@mila.quebec to receive lab announcements. Sign up [here](https://groups.google.com/a/mila.quebec/g/real/members).
+Contact Ali (Alihusein Kuwajerwala) on slack to get added to real@mila.quebec to receive lab announcements. He will need this link [here](https://groups.google.com/a/mila.quebec/g/real/members).
 
 ### 3. Compute Canada Access
 Request access to Compute Canada. Learn how to do that [on the Compute Canada wiki page](https://github.com/montrealrobotics/montrealrobotics.github.io/wiki/How-to-use-Compute-Canada).
