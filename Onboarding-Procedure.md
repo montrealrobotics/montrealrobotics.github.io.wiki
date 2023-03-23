@@ -1,6 +1,6 @@
 Current maintainer: Alihusein Kuwajerwala, and Liam and Glen
 
-#This guide is now deprecated. The onboarding guide is now located as a pinned message on the #onboarding channel in the montreal robotics slack.
+# This guide is now deprecated. The onboarding guide is now located as a pinned message on the #onboarding channel in the montreal robotics slack.
 
 ## (Depreceated) REAL Lab Onboarding Guide
 
