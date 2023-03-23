@@ -1,6 +1,8 @@
 Current maintainer: Alihusein Kuwajerwala, and Liam and Glen
 
-# REAL Lab Onboarding Guide
+#This guide is now deprecated. The onboarding guide is now located as a pinned message on the #onboarding channel in the montreal robotics slack.
+
+## (Depreceated) REAL Lab Onboarding Guide
 
 There are a handful of systems you need to get access to when you join the lab. Follow the steps below to get access to all the necessary systems and resources.
 
