@@ -97,7 +97,7 @@ and respond to the interactive prompt to create a key pair.
 
 You will need to copy your public key to the lab machine for the login to work. For this to work, password authentication must be allowed on the lab machine; we always disable this except when copying new encryption keys for new users. Reach out to Simon or another member who is familiar with the machines to set this up for you.
 
-Before you do this, setup a more convenient way to log into the lab machine remotely by adding these aliases to your SSH config (example shown for the `green` and `blue` lab machines):
+Before you do this, setup a more convenient way to log into the lab machine remotely by adding these aliases to your SSH config (example shown for the `green`, `blue`, `red` and `rainbow` lab machines):
 
 ```
 Host blue
@@ -109,6 +109,19 @@ Host blue
 Host green
    ProxyJump arcade
    HostName 172.19.8.32
+   User <<your lab username here>>
+   PreferredAuthentications password
+
+Host red
+   ProxyJump arcade
+   HostName 172.19.8.54
+   User <<your lab username here>>
+   PreferredAuthentications password
+
+Host rainbow
+   ProxyJump arcade
+   HostName 172.19.8.55
+   User simon
    User <<your lab username here>>
    PreferredAuthentications password
 ```
@@ -162,6 +175,19 @@ Host green
    HostName 172.19.8.32
    User <<your lab username here>>
    PreferredAuthentications publickey
+
+Host red
+   ProxyJump arcade
+   HostName 172.19.8.54
+   User <<your lab username here>>
+   PreferredAuthentications publickey
+
+Host rainbow
+   ProxyJump arcade
+   HostName 172.19.8.55
+   User simon
+   User <<your lab username here>>
+   PreferredAuthentications publickey
 ```
 
 You should now be able to access the lab machine using `ssh <<alias to the lab machine>>` without being prompted for a password on the lab machine. You will still be prompted for the login node password, however.
@@ -185,3 +211,9 @@ Host arcade
 ```
 
 For this to work, the `~/.ssh/control/` directory must exist; you will need to create it. The session persistance time can be adjusted as you wish by changing the value associated with the `ControlPersist` attribute.
+
+If the connection to the login node drops out, multiplexing is sometimes slow to recognize this and start a new session. You can force the session to exit using this:
+
+```
+ssh -O exit arcade
+```
