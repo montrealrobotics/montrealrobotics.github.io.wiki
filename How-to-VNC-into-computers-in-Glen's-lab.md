@@ -68,4 +68,4 @@ If you are on macOS, you have a built-in VNC client you can access through `Find
 
 # _Further reading_
 
-Much of this short guide was put together using information [https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-20-04](from this longer guide).
+Much of this short guide was put together using information [from this page](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-20-04).
