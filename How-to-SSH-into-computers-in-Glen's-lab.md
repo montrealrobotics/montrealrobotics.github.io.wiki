@@ -33,7 +33,7 @@ Check that the credentials are working by logging into the node. On your local m
 ```
 Host arcade
    HostName arcade.iro.umontreal.ca
-   User <<your login node username here>>
+   User $LOGIN_NODE_USERNAME
    PreferredAuthentications password
 ```
 
@@ -73,11 +73,11 @@ If you don't already have an account on the machine you want to connect to, you'
 
 > If you already have an account on a lab machine and want to create one for a new lab member, you can do so remotely by first running 
 > ```
-> sudo adduser <<new username here>>
+> sudo adduser $NEW_USERNAME
 > ``` 
 > to create the account, and then 
 > ```
-> sudo usermod -aG sudo <<new username here>>
+> sudo usermod -aG sudo $NEW_USERNAME
 > ``` 
 > to promote it to administrator. For security, have the new lab member change the password as soon as they get access to the machine.
 
@@ -103,26 +103,25 @@ Before you do this, setup a more convenient way to log into the lab machine remo
 Host blue
    ProxyJump arcade
    HostName 172.19.8.33
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host green
    ProxyJump arcade
    HostName 172.19.8.32
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host red
    ProxyJump arcade
    HostName 172.19.8.54
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host rainbow
    ProxyJump arcade
    HostName 172.19.8.55
-   User simon
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 ```
 
@@ -130,11 +129,11 @@ Note the use of the `ProxyJump` keyword: this is telling `ssh` to connect to the
 
 Once this is done, you can copy your SSH key. If the key you will be using for this is in the default location (`~/.ssh/id_rsa.pub`), you can simply run
 ```
-ssh-copy-id <<alias to the lab machine>>
+ssh-copy-id $SSH_ALIAS_TO_LAB_MACHINE
 ```
 If the key you are using is not in the default location, specify it with the `-i` argument;
 ```
-ssh-copy-id -i <<location of your public key>> <<alias to the lab machine>>
+ssh-copy-id -i $LOCATION_OF_YOUR_PUBLIC_KEY $SSH_ALIAS_TO_LAB_MACHINE
 ```
 
 The key copying utility will first ask for your login node password, and then your lab machine password.
@@ -167,30 +166,30 @@ Edit your SSH config to use public key login rather than password login (note th
 Host blue
    ProxyJump arcade
    HostName 172.19.8.33
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
 Host green
    ProxyJump arcade
    HostName 172.19.8.32
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
 Host red
    ProxyJump arcade
    HostName 172.19.8.54
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
 Host rainbow
    ProxyJump arcade
    HostName 172.19.8.55
    User simon
-   User <<your lab username here>>
+   User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 ```
 
-You should now be able to access the lab machine using `ssh <<alias to the lab machine>>` without being prompted for a password on the lab machine. You will still be prompted for the login node password, however.
+You should now be able to access the lab machine using `ssh $SSH_ALIAS_TO_LAB_MACHINE` without being prompted for a password on the lab machine. You will still be prompted for the login node password, however.
 
 ***
 
@@ -203,7 +202,7 @@ Edit your SSH config to obtain the following (we specifically care about the `Co
 ```
 Host arcade
    HostName arcade.iro.umontreal.ca
-   User <<your login node username here>>
+   User $LOGIN_NODE_USERNAME
    PreferredAuthentications password
    ControlPath ~/.ssh/control/%r@%h:%p
    ControlMaster auto
