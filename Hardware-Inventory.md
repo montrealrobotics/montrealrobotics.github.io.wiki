@@ -14,7 +14,7 @@ We should create a wiki page for each robot to provide details of how to use the
 | Husky  |   |   |   | with HDL 32 LiDAR, Sick LMS lidar, pint grey, Garmen GPS (Jetxon TX-2?)  |
 | Sword fighting robot  |   |   |   |   |
 | PiRobot |   |   |   | with RGB-D sensor  |
-| Jackel |   |   |   | with VLP-16 LiDAR, hokuyu lidar, point grey camera, Garmin GPS (Jetson TX-2?) |
+| Jackal |   |   |   | with VLP-16 LiDAR, hokuyu lidar, point grey camera, Garmin GPS (Jetson TX-2?) |
 | Stanford Pupper |   |   |   | with RGB-D camera and soon with ErgoJr-based gripper |
 | Duckietown |   |   |   | RBD?  |
 | Parrot AR Drone 2.0 | 1  |   |  Missing | [specs](https://en.wikipedia.org/wiki/Parrot_AR.Drone)  |
