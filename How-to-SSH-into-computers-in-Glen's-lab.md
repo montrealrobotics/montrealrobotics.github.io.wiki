@@ -65,7 +65,7 @@ For your own convenience and for security reasons, we ask that you setup public 
 
 ## `1.0` : Get an account on the machines
 
-If you don't already have an account on the machine you want to connect to, you'll have to create one. You can reach out to Simon or someone else you know already has an account. This is easy to do if both of you are at the lab. It can also be done remotely.
+If you don't already have an account on the machine you want to connect to, you'll have to create one. You can reach out to Léa or someone else you know already has an account. This is easy to do if both of you are at the lab. It can also be done remotely.
 
 ***
 
@@ -95,7 +95,7 @@ and respond to the interactive prompt to create a key pair.
 
 ## `1.2` : Install the encryption key on the lab machine
 
-You will need to copy your public key to the lab machine for the login to work. For this to work, password authentication must be allowed on the lab machine; we always disable this except when copying new encryption keys for new users. Reach out to Simon or another member who is familiar with the machines to set this up for you.
+You will need to copy your public key to the lab machine for the login to work. For this to work, password authentication must be allowed on the lab machine; we always disable this except when copying new encryption keys for new users. Reach out to Léa or another member who is familiar with the machines to set this up for you.
 
 Before you do this, setup a more convenient way to log into the lab machine remotely by adding these aliases to your SSH config (example shown for the `green`, `blue`, `red` and `rainbow` lab machines):
 
@@ -184,7 +184,6 @@ Host red
 Host rainbow
    ProxyJump arcade
    HostName 172.19.8.55
-   User simon
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 ```
