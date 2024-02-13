@@ -102,25 +102,31 @@ Before you do this, setup a more convenient way to log into the lab machine remo
 ```
 Host blue
    ProxyJump arcade
-   HostName 172.19.8.33
+   HostName blue.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host green
    ProxyJump arcade
-   HostName 172.19.8.32
+   HostName green.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host red
    ProxyJump arcade
-   HostName 172.19.8.54
+   HostName red01.duckietown.local
+   User $LAB_MACHINE_USERNAME
+   PreferredAuthentications password
+
+Host rainbow
+   ProxyJump arcade
+   HostName rainbow.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
 Host deepspace
    ProxyJump arcade
-   HostName 172.19.8.55
+   HostName deepspace.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 ```
@@ -165,25 +171,31 @@ Edit your SSH config to use public key login rather than password login (note th
 ```
 Host blue
    ProxyJump arcade
-   HostName 172.19.8.33
+   HostName blue.duckietown.local
    User $LAB_MACHINE_USERNAME
-   PreferredAuthentications publickey
+   PreferredAuthentications password
 
 Host green
    ProxyJump arcade
-   HostName 172.19.8.32
+   HostName green.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
 Host red
    ProxyJump arcade
-   HostName 172.19.8.54
+   HostName red01.duckietown.local
+   User $LAB_MACHINE_USERNAME
+   PreferredAuthentications publickey
+
+Host rainbow
+   ProxyJump arcade
+   HostName rainbow.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
 Host deepspace
    ProxyJump arcade
-   HostName 172.19.8.55
+   HostName deepspace.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 ```
