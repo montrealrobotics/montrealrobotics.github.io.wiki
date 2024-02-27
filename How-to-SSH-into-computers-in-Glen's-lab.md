@@ -124,9 +124,9 @@ Host rainbow
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 
-Host deepspace
+Host black
    ProxyJump arcade
-   HostName deepspace.duckietown.local
+   HostName black.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications password
 ```
