@@ -97,7 +97,7 @@ and respond to the interactive prompt to create a key pair.
 
 You will need to copy your public key to the lab machine for the login to work. For this to work, password authentication must be allowed on the lab machine; we always disable this except when copying new encryption keys for new users. Reach out to Léa or another member who is familiar with the machines to set this up for you.
 
-Before you do this, setup a more convenient way to log into the lab machine remotely by adding these aliases to your SSH config (example shown for the `green`, `blue`, `red` and `deepspace` lab machines):
+Before you do this, setup a more convenient way to log into the lab machine remotely by adding these aliases to your SSH config (example shown for the `green`, `blue`, `red` and `black` lab machines):
 
 ```
 Host blue
@@ -193,9 +193,9 @@ Host rainbow
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 
-Host deepspace
+Host black
    ProxyJump arcade
-   HostName deepspace.duckietown.local
+   HostName black.duckietown.local
    User $LAB_MACHINE_USERNAME
    PreferredAuthentications publickey
 ```
