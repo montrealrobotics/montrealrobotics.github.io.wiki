@@ -16,6 +16,8 @@ You need the `--recurse-submodules` part because the "website assets" are actual
 
 Then enter the `montrealrobotics.github.io` directory. 
 
+**In case you need to view the website locally on your machine other than that editing the source branch is enough to trigger a github action to rebuild the website from source branch.**
+
 From there type:
 
     make install
@@ -32,15 +34,13 @@ and then pointing your browser to [http://localhost:5000](http://localhost:5000)
 
 The website is hosted on Github with [Github Pages](https://pages.github.com/) and there is a `CNAME` record that specifies the URL that we have registered, which is [montrealrobotics.ca](montrealrobotics.ca). That means that pushing to github automatically updates the website (you may have to wait a minute or so for the hooks to take effect). For this reason you should also always view your changes locally before pushing them to Git. 
 
-The default branch of the website repo is `source` but the branch that is actually hosting the website is `master`. You should only make changes to the `source` branch (anything you change on master will eventually get overwritten anyways).
+The default branch of the website repo is `source` and currently it is the branch hosting the website. You should only make changes to the `source` branch.
 
-Once you have made your changes to `source` your should commit and push them to git and then run:
-
-    make deploy
-    
-This calls a script that builds the website on the `master` branch and pushes it. 
+Once you have made your changes to `source` your should commit and push them to git.
 
 A lot of the website data is not stored in markdown files, but actually in easier to use [YAML files](https://en.wikipedia.org/wiki/YAML), which is just a way of storing structured text. These files are parsed and used to generate the content on the pages. 
+***
+
 
 ## Common Things to Edit
 
